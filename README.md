@@ -1,126 +1,141 @@
-# Retail Sales Analysis | Excel • SQL • Power BI
+# 🛒 Retail Sales Analysis | Excel • SQL • Power BI
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/ODBC-Live_Connection-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DAX-Measures-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
+
+---
 
 ## 📌 Project Overview
-This project analyzes retail sales data to understand:
-- Overall sales performance
-- Product category contribution
-- Customer demographics (Age Group & Gender)
-- Monthly sales trends
 
-The goal is to build a **near real-time interactive dashboard** using Excel, SQL Server, and Power BI,
-where new data inserts automatically reflect in reports.
+This project builds a **near real-time interactive sales dashboard** by connecting Excel, SQL Server, and Power BI into a seamless data pipeline.
 
-Dataset size: ~1,000+ transactions across multiple product categories and customer demographics.
+| Detail | Info |
+|---|---|
+| 📦 Dataset Size | ~1,000+ transactions |
+| 🗂️ Categories | Multiple product categories |
+| 👥 Demographics | Age Group & Gender |
+| 📅 Trend Analysis | Monthly sales patterns |
+| ⚡ Reporting Type | Near Real-Time via ODBC |
 
+---
 
-## 🎯 Problem Statement
-Retail businesses need a centralized system to track sales performance, customer demographics, and product trends.
-Manual reporting from Excel is error-prone and not scalable.
+## ❓ Problem Statement
 
-This project solves the problem by:
-- Cleaning raw Excel sales data
-- Storing it in a structured SQL Server database
-- Creating a near real-time Power BI dashboard for decision-making
+Retail businesses need a **centralized system** to track sales performance, customer demographics, and product trends. Manual Excel reporting is error-prone and not scalable.
 
+**This project solves it by:**
+- ✅ Cleaning raw Excel sales data
+- ✅ Storing it in a structured **SQL Server** database
+- ✅ Creating a near real-time **Power BI dashboard** for decision-making
+
+---
+
+## 🔄 Data Architecture & Workflow
+
+```
+📥 Raw Excel Data
+      ↓
+🧹 Data Cleaning & Validation (Excel)
+      ↓
+🗄️ SQL Server — Master Sales Table
+      ↓
+➕ New Records → Insert Table (Insert-Only Access)
+      ↓
+👁️ SQL View — Read-Only Reporting Layer
+      ↓
+🔗 ODBC Live Connection
+      ↓
+📊 Power BI Dashboard (Auto-updates on Refresh)
+```
+
+---
+
+## 📊 Dashboard Preview
+
+![Retail Sales Dashboard](https://github.com/user-attachments/assets/d2cb6fe5-ff6d-4ee4-b7f8-0a40f19fd4ad)
+
+---
+
+## ⚡ Near Real-Time Reporting
+
+Power BI is connected to SQL Server via **ODBC**. Whenever new sales records are inserted into SQL Server, the dashboard updates after refresh — simulating **near real-time reporting** used in real businesses.
+
+---
+
+## 📈 Key KPIs
+
+| KPI | Description |
+|---|---|
+| 📌 Total Transactions | Count of all sales records |
+| 📦 Total Units Sold | Sum of all quantities sold |
+| 💰 Total Sales | ₹4.6 Lakhs across all transactions |
+
+---
+
+## 🔍 Key Insights
+
+- 💰 **Total sales ~₹4.6 Lakhs** across all transactions
+- 🏆 **Electronics & Clothing** contribute the highest revenue share
+- 👥 **Age group 46–60** drives the majority of sales
+- 📅 **Monthly fluctuations** indicate seasonal buying patterns
+- ⚖️ Sales distribution between **genders is relatively balanced**
+
+---
 
 ## 🛠️ Tools & Technologies
 
-- **Excel**
-  - Raw data storage
-  - Data cleaning & validation
+| Tool | Purpose |
+|---|---|
+| **Microsoft Excel** | Raw data storage, cleaning & validation |
+| **SQL Server** | Master table, insert-only & read-only access control |
+| **ODBC** | Live connection between SQL Server and Power BI |
+| **Power BI** | Data modeling, DAX measures, interactive dashboard |
 
-- **SQL Server**
-  - Master sales table
-  - Insert-only access for data entry
-  - Read-only SQL view for reporting
+---
 
-- **ODBC**
-  - Live connection between SQL Server and Power BI
+## 📊 Dashboard Features
 
-- **Power BI**
-  - Data modeling
-  - DAX measures
-  - Interactive dashboard & slicers
+- 📅 Date range slicer
+- 🏷️ Product category filter
+- 👫 Gender filter
+- 🎂 Age group analysis
+- ⚡ Near real-time refresh from SQL Server
 
-
-## 🔄 Data Workflow
-1. Raw sales data collected in Excel
-2. Cleaned and validated in Excel
-3. Loaded into SQL Server (Master Table)
-4. New records inserted via Insert Table
-5. Read-only SQL View created for reporting
-6. Power BI connected to SQL Server using ODBC with scheduled/manual refresh (near real-time simulation).
-7. Dashboard auto-updates on refresh
-
-   
-## ⚡ Near Real-Time Reporting
-- Power BI is connected to SQL Server via ODBC
-- Whenever new sales records are inserted into SQL Server,
-  the dashboard updates after refresh
-- This simulates near real-time reporting used in businesses
-
-
-## 📊 Key KPIs
-- 📌 Total Transactions
-- 📦 Total Units Sold
-- 💰 Total Sales (₹)
-
-
-## 📈 Analytical Insights & Visuals
-- Sales by Product Category
-- Sales by Gender
-- Monthly Sales Trend
-- Customer Age Group Analysis
-
-
-## 🧱 Data Architecture
-Excel → SQL Server (Master Table) → SQL View (Read-Only) → Power BI Dashboard
-
-- **Master Table**: Stores all sales records
-- **Insert File**: Used only to add new rows
-- **View-Only File**: Read-only view for reporting
-
-
-## 📈 Dashboard Features
-- Date range slicer
-- Product category filter
-- Gender filter
-- Age group analysis
-- Near real-time refresh from SQL Server
-
+---
 
 ## 🚀 Skills Demonstrated
-- Data Cleaning & Validation
-- SQL Table Design & Views
-- Insert-only & Read-only access control
-- Power BI Data Modeling
-- DAX Measures
-- Dashboard Design & UX
-- Business KPI Analysis
 
+| Skill | Details |
+|---|---|
+| 🧹 Data Cleaning | Excel validation & preprocessing |
+| 🗄️ SQL Design | Table design, views, insert/read-only access |
+| 📊 Power BI | Data modeling, DAX measures, dashboard UX |
+| 🔗 Data Pipeline | End-to-end Excel → SQL → Power BI setup |
+| 📈 Business Analysis | KPI design & insight generation |
 
-## 📷 Dashboard Preview
-![Retail Sales Dashboard]<img width="1170" height="660" alt="Dashboard" src="https://github.com/user-attachments/assets/d2cb6fe5-ff6d-4ee4-b7f8-0a40f19fd4ad" />
-
+---
 
 ## ✅ Key Learnings
-- Creating insert-only and view-only access in SQL
+
+- Creating **insert-only** and **view-only** access layers in SQL
 - Building near real-time dashboards in Power BI
 - Designing professional KPI dashboards
-- End-to-end data pipeline setup
+- Setting up an **end-to-end data pipeline**
 
-
-## 🔍 Key Insights
-- Total sales amount to approximately ₹4.6 Lakhs across all transactions
-- Electronics and Clothing categories contribute a significant share of revenue
-- Majority of sales come from customers in the 46–60 age group
-- Monthly sales show noticeable fluctuations, indicating seasonality
-- Sales distribution between genders is relatively balanced
-
+---
 
 ## 🔮 Future Improvements
-- Implement DirectQuery for live dashboards
-- Add role-level security (RLS) in Power BI
-- Automate data ingestion using Power Automate
-- Add profit & margin analysis
+
+- 🔴 Implement **DirectQuery** for fully live dashboards
+- 🔐 Add **Role-Level Security (RLS)** in Power BI
+- ⚙️ Automate data ingestion using **Power Automate**
+- 💹 Add **profit & margin analysis**
+
+---
+
+*Built with ❤️ by [Keya Kuniya](https://github.com/keyakuniya1905)*
