@@ -1,0 +1,3 @@
+CREATE LOGIN ViewUser
+WITH PASSWORD = 'View@123';
+GO
